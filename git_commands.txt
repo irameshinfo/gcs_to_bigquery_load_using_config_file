@@ -1,6 +1,6 @@
 1.git init
 
-2. git remote add origin https://github.com/irameshinfo/hackthon_use_case.git
+2. git remote add origin https://github.com/irameshinfo/gcs_to_bigquery_load_using_config_file.git
 
 3. git add .
 
