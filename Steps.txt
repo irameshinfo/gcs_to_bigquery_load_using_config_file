@@ -1,0 +1,20 @@
+1. create service account
+
+2. provide required permission
+
+3. move the input files in the required gcs path
+
+4. move the config file in the required gcs path
+
+5. move the pyspak script into the required gcs path
+
+6. create the required data sets and tables in curated layer in the BQ 
+
+7. compile the stored procdure in the BQ
+
+7. create cluster
+
+8. place the dag script in composer dag folder
+
+9. trigger the dag
+

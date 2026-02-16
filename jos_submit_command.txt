@@ -1,0 +1,1 @@
+gcloud dataproc jobs submit pyspark gs://ameshsamplebucket/load_data_from_gcs_to_bq_using_config.py --cluster=my-cluster --region=us-central1 --config_path=gs://rameshsamplebucket/config/config.json

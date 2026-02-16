@@ -1,0 +1,35 @@
+{
+  "project_id": "ranjanrishi-project",
+  "dataset": "rawlayer",
+  "temporary_gcs_bucket": "ramtempbucket7",
+  "region": "us-central1",
+  "cluster_name": "my-cluster",
+  "pyspark_uri": "gs://rameshsamplebucket/load_data_from_gcs_to_bq_using_config.py",
+  "tables": [
+    {
+      "name": "account",
+      "input_path": "gs://rameshsamplebucket/Datafile_accounts.csv",
+      "mode": "overwrite"
+    },
+    {
+      "name": "branch",
+      "input_path": "gs://rameshsamplebucket/Datafile_branches.csv",
+      "mode": "overwrite"
+    },
+    {
+      "name": "customer",
+      "input_path": "gs://rameshsamplebucket/Datafile_customers.csv",
+      "mode": "overwrite"
+    },
+    {
+      "name": "products",
+      "input_path": "gs://rameshsamplebucket/Datafile_products.csv",
+      "mode": "overwrite"
+    },
+    {
+      "name": "transaction",
+      "input_path": "gs://rameshsamplebucket/Datafile_transactions.csv",
+      "mode": "overwrite"
+    }
+  ]
+}
